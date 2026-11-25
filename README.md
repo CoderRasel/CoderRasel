@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Rasel Ahammed
+</-- # Hi there, I'm Rasel Ahammed -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=280&section=header&text=Rasel%20Ahammed&fontSize=60&fontColor=0F172A&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=22&descColor=0F172A" width="100%"/>
 
