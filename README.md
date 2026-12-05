@@ -1,10 +1,17 @@
-<div align="center">
+ <div align="center">
 
-<!-- # Hi there, I'm Rasel Ahammed -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=280&section=header&text=Rasel%20Ahammed&fontSize=60&fontColor=0F172A&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Bangladesh&descAlignY=55&descSize=22&descColor=0F172A" width="100%" alt="Rasel Ahammed - Full Stack Developer in Bangladesh"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=280&section=header&text=Rasel%20Ahammed&fontSize=60&fontColor=0F172A&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=22&descColor=0F172A" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+from+Bangladesh;Next.js+%2B+React+%2B+TypeScript;Python+%2B+Django+%2B+Flask;Backend+Systems+%7C+REST+APIs;Web+Scraping+%7C+PDF+Parsing+%7C+Automation;Building+Practical+Software+Solutions" alt="Rasel Ahammed - Developer Skills"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%2B+React+%2B+TypeScript;Python+%28Flask%29+%2B+Django+%2B+Node.js;Web+Scraping+%7C+PDF+Parsing+%7C+UI%2FUX;Building+Email+Splitter+Pro+%26+TeleDrive%22%20alt=%22Typing%20SVG%22%20/%3E" alt="Typing SVG" />
+<br/>
+
+<a href="https://raseldev.tech/">
+  <img src="https://img.shields.io/badge/Portfolio-raseldev.tech-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0F172A" alt="Rasel Ahammed Portfolio"/>
+</a>
+<a href="https://github.com/CoderRasel">
+  <img src="https://img.shields.io/badge/GitHub-CoderRasel-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+</a>
 
 <br/>
 
@@ -15,124 +22,126 @@
 
 <br/>
 
-## 👤 Who I Am
+## 👋 About Me
+
+I'm **Rasel Ahammed**, a Full Stack Developer from **Bangladesh**, interested in building modern web applications, backend systems, REST APIs and practical software solutions.
+
+I work with Python, Django, Flask, JavaScript, TypeScript, React and Next.js. I also explore web scraping, PDF processing, API integrations and automation.
+
+- 🌐 **Portfolio:** [https://raseldev.tech/](https://raseldev.tech/)
+- 💻 **GitHub:** [github.com/CoderRasel](https://github.com/CoderRasel)
+- 📍 **Location:** Bangladesh
+- 🚀 **Focus:** Full Stack Web Development and Backend Engineering
+- 🤝 **Open to:** Freelance projects and collaborations
+
+## 🧑‍💻 Technical Profile
 
 ```typescript
 const raselAhammed = {
+  name: "Rasel Ahammed",
   title: "Full Stack Developer",
-  stack: {
-    frontend: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
-    backend: ["Python (Flask, SQLAlchemy)", "Node.js"],
-    tools: ["Git", "Docker", "Arduino/IoT", "Vercel"],
-    specialties: ["Web Scraping", "PDF Parsing", "UI/UX Design"],
-  },
-  launchedProjects: ["Email Splitter Pro", "TeleDrive"],
-  certifications: [], // none listed yet
-  status: "Available for freelance work & collaborations",
-  openTo: ["Freelance Projects", "Collaborations"],
-} as const;
-```
+  location: "Bangladesh",
 
-<br/>
+  frontend: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS",
+    "HTML",
+    "CSS",
+  ],
+
+  backend: [
+    "Python",
+    "Django",
+    "Flask",
+    "SQLAlchemy",
+    "Node.js",
+    "PHP",
+    "Laravel",
+  ],
+
+  databases: [
+    "MySQL",
+    "PostgreSQL",
+    "SQLite",
+  ],
+
+  tools: [
+    "Git",
+    "Docker",
+    "Vercel",
+    "Firebase",
+    "Arduino / IoT",
+  ],
+
+  specialties: [
+    "REST API Development",
+    "Web Scraping",
+    "PDF Parsing",
+    "Automation",
+    "API Integration",
+  ],
+
+  interests: [
+    "Blockchain Development",
+    "Software Engineering",
+    "AI Integrations",
+  ],
+
+  portfolio: "https://raseldev.tech/",
+};
+```
 
 ## 🚀 Featured Projects
 
 ### 📧 Email Splitter Pro
 
-Email Splitter Pro is a high-performance, multi-threaded Windows desktop application designed to process, filter, and split massive email datasets (1M+ records) with extreme speed and precision.
+A Windows desktop application designed to process, filter and split large email datasets, with a focus on efficient data processing and handling large files.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=Email-Splitter-Pro-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Email Splitter Pro repo card"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=Email-Splitter-Pro-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Email Splitter Pro repository"/>
 </div>
 
-| Layer | Technology |
+| Detail | Description |
 |---|---|
-| Platform | Windows Desktop Application |
-| Architecture | Multi-threaded processing engine |
-| Focus | Bulk email dataset filtering & splitting (1M+ records) |
+| Platform | Windows Desktop |
+| Architecture | Multi-threaded processing |
+| Focus | Email dataset filtering and splitting |
 
-📦 [Releases / Download](https://github.com/CoderRasel/Email-Splitter-Pro-Releases/releases) &nbsp;•&nbsp; 💻 [Code](https://github.com/CoderRasel/Email-Splitter-Pro-Releases)
-
-<br/>
+📦 [Download / Releases](https://github.com/CoderRasel/Email-Splitter-Pro-Releases/releases) · 💻 [Repository](https://github.com/CoderRasel/Email-Splitter-Pro-Releases)
 
 ### ☁️ TeleDrive
 
-Your personal cloud storage, powered by Telegram.
+A personal cloud storage project powered by Telegram, designed to provide file storage and retrieval through Telegram integration.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=TeleDrive-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="TeleDrive repo card"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=TeleDrive-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="TeleDrive repository"/>
 </div>
 
-| Layer | Technology |
+| Detail | Description |
 |---|---|
+| Category | Personal Cloud Storage |
 | Integration | Telegram Bot API |
-| Category | Personal cloud storage |
-| Focus | File storage & retrieval via Telegram |
+| Focus | File storage and retrieval |
 
-📦 [Releases / Download](https://github.com/CoderRasel/TeleDrive-Releases/releases) &nbsp;•&nbsp; 💻 [Code](https://github.com/CoderRasel/TeleDrive-Releases)
+📦 [Download / Releases](https://github.com/CoderRasel/TeleDrive-Releases/releases) · 💻 [Repository](https://github.com/CoderRasel/TeleDrive-Releases)
 
-<br/>
-<!--
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
+
+<div align="center">
 
 **Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=ts,py" alt="Languages"/>
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,php" alt="Python JavaScript TypeScript PHP"/>
 
-**Backend & Infra**
-<br/>
-<img src="https://skillicons.dev/icons?i=flask,nodejs,docker" alt="Backend and Infra"/>
+**Frontend Development**
 
-**Cloud & Deployment**
-<br/>
-<img src="https://skillicons.dev/icons?i=vercel" alt="Cloud and Deployment"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css" alt="Next.js React Tailwind HTML CSS"/>
 
-**Dev Tools & Hardware**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,arduino" alt="Dev Tools and Hardware"/>
+**Backend Development**
 
-<br/>
- -->
+<img src="https://skillicons.dev/icons?i=django,flask,nodejs,laravel" alt="Django Flask Node.js Laravel"/>
 
-
-## 📊 GitHub Stats
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=CoderRasel&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="CoderRasel's GitHub Stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderRasel&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Top Languages"/>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=CoderRasel&theme=dark&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=CoderRasel&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CoderRasel&bg_color=2E3440&color=7DD3FC&line=7DD3FC&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-</div>
-
-<br/>
-
-## 🔗 Connect with Me
-
-<div align="center">
-
-<a href="https://www.facebook.com/raseldev.me" target="_blank">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-<a href="https://www.raseldev.tech/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0F172A" alt="Portfolio"/>
-</a>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=150&section=footer&animation=twinkling" width="100%"/>
+**Databases and
