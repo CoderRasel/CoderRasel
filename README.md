@@ -62,6 +62,8 @@ A personal cloud storage project powered by Telegram, designed for file storage 
 - GitHub: https://github.com/CoderRasel
 - Facebook: https://www.facebook.com/raseldev.me
 - Instagram: https://www.instagram.com/raseldev.me
+- HashNode: https://raselahammed.hashnode.dev
+- DEV.to: https://dev.to/raselahammed
 
 ---
 
