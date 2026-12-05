@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=280&section=header&text=Rasel%20Ahammed&fontSize=60&fontColor=0F172A&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=22&descColor=0F172A" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%2B+React+%2B+TypeScript;Python+%28Flask%29+%2B+Node.js;Web+Scraping+%7C+PDF+Parsing+%7C+UI%2FUX;Building+Email+Splitter+Pro+%26+TeleDrive" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Next.js+%2B+React+%2B+TypeScript;Python+%28Flask%29+%2B+Django+%2B+Node.js;Web+Scraping+%7C+PDF+Parsing+%7C+UI%2FUX;Building+Email+Splitter+Pro+%26+TeleDrive%22%20alt=%22Typing%20SVG%22%20/%3E" alt="Typing SVG" />
 
 <br/>
 
