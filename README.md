@@ -1,147 +1,68 @@
- <div align="center">
+# Rasel Ahammed
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7DD3FC&height=280&section=header&text=Rasel%20Ahammed&fontSize=60&fontColor=0F172A&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Bangladesh&descAlignY=55&descSize=22&descColor=0F172A" width="100%" alt="Rasel Ahammed - Full Stack Developer in Bangladesh"/>
+**Full Stack Developer | Bangladesh**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+from+Bangladesh;Next.js+%2B+React+%2B+TypeScript;Python+%2B+Django+%2B+Flask;Backend+Systems+%7C+REST+APIs;Web+Scraping+%7C+PDF+Parsing+%7C+Automation;Building+Practical+Software+Solutions" alt="Rasel Ahammed - Developer Skills"/>
+I build modern web applications, backend systems, REST APIs and automation tools.
 
-<br/>
+- 🌐 Portfolio: [raseldev.tech](https://raseldev.tech/)
+- 💻 GitHub: [@CoderRasel](https://github.com/CoderRasel)
+- 📍 Bangladesh
 
-<a href="https://raseldev.tech/">
-  <img src="https://img.shields.io/badge/Portfolio-raseldev.tech-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0F172A" alt="Rasel Ahammed Portfolio"/>
-</a>
-<a href="https://github.com/CoderRasel">
-  <img src="https://img.shields.io/badge/GitHub-CoderRasel-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
-</a>
+## About Me
 
-<br/>
+I'm a Full Stack Developer interested in building practical software solutions. My work focuses on web development, backend engineering, API integration and automation.
 
-<img src="https://komarev.com/ghpvc/?username=CoderRasel&label=Profile%20Views&color=7DD3FC&style=flat-square" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/CoderRasel?label=Followers&style=flat-square&color=7DD3FC&logo=github&logoColor=white" alt="GitHub Followers"/>
+I enjoy learning new technologies and developing projects that solve real-world problems.
 
-</div>
+## Skills
 
-<br/>
+**Frontend:** Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
 
-## 👋 About Me
+**Backend:** Python, Django, Flask, Node.js, PHP, Laravel
 
-I'm **Rasel Ahammed**, a Full Stack Developer from **Bangladesh**, interested in building modern web applications, backend systems, REST APIs and practical software solutions.
+**Database:** MySQL, PostgreSQL, SQLite
 
-I work with Python, Django, Flask, JavaScript, TypeScript, React and Next.js. I also explore web scraping, PDF processing, API integrations and automation.
+**Tools:** Git, Docker, Firebase, Vercel
 
-- 🌐 **Portfolio:** [https://raseldev.tech/](https://raseldev.tech/)
-- 💻 **GitHub:** [github.com/CoderRasel](https://github.com/CoderRasel)
-- 📍 **Location:** Bangladesh
-- 🚀 **Focus:** Full Stack Web Development and Backend Engineering
-- 🤝 **Open to:** Freelance projects and collaborations
+**Other:** REST APIs, Web Scraping, PDF Parsing, Automation
 
-## 🧑‍💻 Technical Profile
+## Featured Projects
 
-```typescript
-const raselAhammed = {
-  name: "Rasel Ahammed",
-  title: "Full Stack Developer",
-  location: "Bangladesh",
+### Email Splitter Pro
 
-  frontend: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "JavaScript",
-    "Tailwind CSS",
-    "HTML",
-    "CSS",
-  ],
+A Windows desktop application for processing, filtering and splitting large email datasets using multi-threaded processing.
 
-  backend: [
-    "Python",
-    "Django",
-    "Flask",
-    "SQLAlchemy",
-    "Node.js",
-    "PHP",
-    "Laravel",
-  ],
+- Platform: Windows
+- Focus: Efficient email data processing
 
-  databases: [
-    "MySQL",
-    "PostgreSQL",
-    "SQLite",
-  ],
+[Repository](https://github.com/CoderRasel/Email-Splitter-Pro-Releases) · [Releases](https://github.com/CoderRasel/Email-Splitter-Pro-Releases/releases)
 
-  tools: [
-    "Git",
-    "Docker",
-    "Vercel",
-    "Firebase",
-    "Arduino / IoT",
-  ],
+### TeleDrive
 
-  specialties: [
-    "REST API Development",
-    "Web Scraping",
-    "PDF Parsing",
-    "Automation",
-    "API Integration",
-  ],
+A personal cloud storage project powered by Telegram, designed for file storage and retrieval through Telegram integration.
 
-  interests: [
-    "Blockchain Development",
-    "Software Engineering",
-    "AI Integrations",
-  ],
+- Integration: Telegram Bot API
+- Category: Personal Cloud Storage
 
-  portfolio: "https://raseldev.tech/",
-};
-```
+[Repository](https://github.com/CoderRasel/TeleDrive-Releases) · [Releases](https://github.com/CoderRasel/TeleDrive-Releases/releases)
 
-## 🚀 Featured Projects
-
-### 📧 Email Splitter Pro
-
-A Windows desktop application designed to process, filter and split large email datasets, with a focus on efficient data processing and handling large files.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=Email-Splitter-Pro-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Email Splitter Pro repository"/>
-</div>
-
-| Detail | Description |
-|---|---|
-| Platform | Windows Desktop |
-| Architecture | Multi-threaded processing |
-| Focus | Email dataset filtering and splitting |
-
-📦 [Download / Releases](https://github.com/CoderRasel/Email-Splitter-Pro-Releases/releases) · 💻 [Repository](https://github.com/CoderRasel/Email-Splitter-Pro-Releases)
-
-### ☁️ TeleDrive
-
-A personal cloud storage project powered by Telegram, designed to provide file storage and retrieval through Telegram integration.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CoderRasel&repo=TeleDrive-Releases&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="TeleDrive repository"/>
-</div>
-
-| Detail | Description |
-|---|---|
-| Category | Personal Cloud Storage |
-| Integration | Telegram Bot API |
-| Focus | File storage and retrieval |
-
-📦 [Download / Releases](https://github.com/CoderRasel/TeleDrive-Releases/releases) · 💻 [Repository](https://github.com/CoderRasel/TeleDrive-Releases)
-
-## 🛠️ Technology Stack
+## GitHub Statistics
 
 <div align="center">
 
-**Languages**
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=CoderRasel&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics"/>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,php" alt="Python JavaScript TypeScript PHP"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderRasel&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
 
-**Frontend Development**
+</div>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css" alt="Next.js React Tailwind HTML CSS"/>
+## Connect
 
-**Backend Development**
+- Portfolio: https://raseldev.tech/
+- GitHub: https://github.com/CoderRasel
+- Facebook: https://www.facebook.com/raseldev.me
+- Instagram: https://www.instagram.com/raseldev.me
 
-<img src="https://skillicons.dev/icons?i=django,flask,nodejs,laravel" alt="Django Flask Node.js Laravel"/>
+---
 
-**Databases and
+*Building, learning and improving one project at a time.*
