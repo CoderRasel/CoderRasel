@@ -72,7 +72,7 @@ Your personal cloud storage, powered by Telegram.
 📦 [Releases / Download](https://github.com/CoderRasel/TeleDrive-Releases/releases) &nbsp;•&nbsp; 💻 [Code](https://github.com/CoderRasel/TeleDrive-Releases)
 
 <br/>
-
+<!--
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -96,6 +96,8 @@ Your personal cloud storage, powered by Telegram.
 <img src="https://skillicons.dev/icons?i=git,arduino" alt="Dev Tools and Hardware"/>
 
 <br/>
+ -->
+
 
 ## 📊 GitHub Stats
 
