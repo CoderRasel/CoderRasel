@@ -46,6 +46,22 @@ A personal cloud storage project powered by Telegram, designed for file storage 
 
 [Repository](https://github.com/CoderRasel/TeleDrive-Releases) · [Releases](https://github.com/CoderRasel/TeleDrive-Releases/releases)
 
+## Featured Technical Articles
+
+Technical articles about backend development, APIs and practical software engineering.
+
+### Building an OpenAI-Compatible AI Gateway with FastAPI
+
+Exploring how to build an AI gateway with OpenAI-compatible endpoints, multiple AI providers and streaming support.
+
+[Read Article](https://raselahammed.hashnode.dev/building-an-openai-compatible-ai-gateway-with-fastapi)
+
+### Building a Task Management Web Application with Django
+
+A practical walkthrough of building a task management application using Python, Django and SQLite.
+
+[Read Article](https://raselahammed.hashnode.dev/building-a-task-management-web-application-with-django)
+
 ## GitHub Statistics
 
 <div align="center">
@@ -62,7 +78,7 @@ A personal cloud storage project powered by Telegram, designed for file storage 
 - GitHub: https://github.com/CoderRasel
 - Facebook: https://www.facebook.com/raseldev.me
 - Instagram: https://www.instagram.com/raseldev.me
-- HashNode: https://raselahammed.hashnode.dev
+- Hashnode: https://raselahammed.hashnode.dev
 - DEV.to: https://dev.to/raselahammed
 
 ---
