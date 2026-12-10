@@ -1,213 +1,86 @@
+# Rasel Ahammed
 
-<!-- ===================================================== -->
-<!-- RASEL AHAMMED | GITHUB PROFILE README                  -->
-<!-- Theme: Black + Neon Green                              -->
-<!-- ===================================================== -->
+**Full Stack Developer | Bangladesh**
 
-<h1 align="center">
-  Rasel Ahammed
-</h1>
+I build modern web applications, backend systems, REST APIs and automation tools.
 
-<h3 align="center">
-  <code>FULL STACK DEVELOPER</code>
-</h3>
+- 🌐 Portfolio: [raseldev.tech](https://raseldev.tech/)
+- 💻 GitHub: [@CoderRasel](https://github.com/CoderRasel)
+- 📍 Bangladesh
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Developing+Backend+Systems+%26+APIs;Python+%7C+Django+%7C+Next.js+%7C+React;Turning+Ideas+Into+Software" alt="Typing SVG" />
-</p>
+## About Me
 
-<p align="center">
-  <a href="https://raseldev.tech">
-    <img src="https://img.shields.io/badge/PORTFOLIO-00FF00?style=for-the-badge&logo=vercel&logoColor=000000" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/CoderRasel">
-    <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=00FF00" alt="GitHub" />
-  </a>
-  <a href="mailto:hello@raseldev.tech">
-    <img src="https://img.shields.io/badge/CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=00FF00" alt="Contact" />
-  </a>
-</p>
+I'm a Full Stack Developer interested in building practical software solutions. My work focuses on web development, backend engineering, API integration and automation.
 
----
+I enjoy learning new technologies and developing projects that solve real-world problems.
 
-## `01` / ABOUT ME
+## Skills
 
-```python
-class RaselAhammed:
-    name = "Rasel Ahammed"
-    role = "Full Stack Developer"
-    location = "Bangladesh"
-    website = "https://raseldev.tech"
+**Frontend:** Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
 
-    interests = [
-        "Web Development",
-        "Backend Engineering",
-        "AI Infrastructure",
-        "Desktop Applications",
-        "Software Architecture",
-    ]
+**Backend:** Python, Django, Flask, Node.js, PHP, Laravel
 
-    currently_exploring = [
-        "Python & Django",
-        "Next.js & React",
-        "Rust & Tauri",
-        "AI Integration",
-    ]
-```
+**Database:** MySQL, PostgreSQL, SQLite
 
-I'm a Full Stack Developer from Bangladesh interested in building modern web applications, backend systems, APIs, and desktop software.
+**Tools:** Git, Docker, Firebase, Vercel
 
-I enjoy working across the stack — from designing user interfaces to developing backend functionality, integrating databases, and exploring new technologies.
+**Other:** REST APIs, Web Scraping, PDF Parsing, Automation
 
-- Developing personal software projects.
-- Building web applications and REST APIs.
-- Exploring AI integrations and infrastructure.
-- Experimenting with desktop application development.
-- Learning new technologies through practical projects.
+## Featured Projects
 
----
+### Email Splitter Pro
 
-## `02` / TECH STACK
+A Windows desktop application for processing, filtering and splitting large email datasets using multi-threaded processing.
 
-**Frontend Development**
+- Platform: Windows
+- Focus: Efficient email data processing
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS" />
-</p>
+[Repository](https://github.com/CoderRasel/Email-Splitter-Pro-Releases) · [Releases](https://github.com/CoderRasel/Email-Splitter-Pro-Releases/releases)
 
-**Backend Development**
+### TeleDrive
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,flask,fastapi,nodejs,php,laravel" alt="Python, Django, Flask, FastAPI, Node.js, PHP and Laravel" />
-</p>
+A personal cloud storage project powered by Telegram, designed for file storage and retrieval through Telegram integration.
 
-**Databases**
+- Integration: Telegram Bot API
+- Category: Personal Cloud Storage
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase" alt="PostgreSQL, MySQL, SQLite and Firebase" />
-</p>
+[Repository](https://github.com/CoderRasel/TeleDrive-Releases) · [Releases](https://github.com/CoderRasel/TeleDrive-Releases/releases)
 
-**Tools & Technologies**
+## Featured Technical Articles
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,rust,tauri,vercel,vscode,arduino" alt="Git, GitHub, Docker, Rust, Tauri, Vercel, VS Code and Arduino" />
-</p>
+Technical articles about backend development, APIs and practical software engineering.
+
+### Building an OpenAI-Compatible AI Gateway with FastAPI
+
+Exploring how to build an AI gateway with OpenAI-compatible endpoints, multiple AI providers and streaming support.
+
+[Read Article](https://raselahammed.hashnode.dev/building-an-openai-compatible-ai-gateway-with-fastapi)
+
+### Building a Task Management Web Application with Django
+
+A practical walkthrough of building a task management application using Python, Django and SQLite.
+
+[Read Article](https://raselahammed.hashnode.dev/building-a-task-management-web-application-with-django)
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=CoderRasel&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics"/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderRasel&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+
+</div>
+
+## Connect
+
+- Portfolio: https://raseldev.tech/
+- GitHub: https://github.com/CoderRasel
+- Facebook: https://www.facebook.com/raseldev.me
+- Instagram: https://www.instagram.com/raseldev.me
+- Hashnode: https://raselahammed.hashnode.dev
+- DEV.to: https://dev.to/raselahammed
 
 ---
 
-## `03` / FEATURED PROJECTS
-
-<p align="center">
-  <b>PERSONAL PROJECTS · EXPERIMENTS · SOFTWARE DEVELOPMENT</b>
-</p>
-
-### 01. AI Gateway Manager
-
-An AI gateway project exploring OpenAI-compatible APIs, multiple AI providers, request management, streaming, and provider integrations.
-
-`Python` `FastAPI` `Next.js` `Docker` `AI Integration`
-
-[Read Project Article →](https://raselahammed.hashnode.dev/building-an-openai-compatible-ai-gateway-with-fastapi)
-
-### 02. Email Splitter Pro
-
-A Windows desktop application designed to process, split, and filter large email datasets using a Rust-powered processing engine.
-
-`Rust` `React` `Vite` `TypeScript` `Tailwind CSS`
-
-[View Repository →](https://github.com/CoderRasel/Email-Splitter-Pro-Releases)
-
-### 03. TeleDrive
-
-A desktop application exploring personal cloud storage powered by Telegram.
-
-`Tauri` `React` `Rust` `Telegram API`
-
-[View Repository →](https://github.com/CoderRasel/TeleDrive-Releases)
-
-### 04. Django Task Management System
-
-A task management application built with Django, featuring task operations and Django Admin integration.
-
-`Python` `Django` `SQLite`
-
-[View Repository →](https://github.com/CoderRasel/Task-Management-System)
-
-### 05. API Gateway
-
-A backend development project exploring API gateway architecture and request handling.
-
-`Backend Development` `API Architecture`
-
-[View Repository →](https://github.com/CoderRasel/API-Gateway)
-
-### 06. Random Password Generator
-
-A utility project for generating random passwords.
-
-[View Repository →](https://github.com/CoderRasel/RandomPasswordGenerator)
-
----
-
-## `04` / AREAS OF INTEREST
-
-- Full Stack Web Development
-- Python & Django Development
-- Next.js & React Applications
-- Backend Engineering
-- REST API Architecture
-- AI Infrastructure & Integrations
-- Desktop Applications
-- Rust & Tauri
-- Web Scraping & Automation
-- PDF Processing
-- Software Architecture
-- Developer Tools
-
----
-
-## `05` / GITHUB STATISTICS
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CoderRasel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF00&icon_color=00FF00&text_color=FFFFFF" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderRasel&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=CoderRasel&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakLabel=00FF00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub Streak" />
-</p>
-
----
-
-## `06` / CONNECT
-
-<p align="center">
-  <a href="https://raseldev.tech">
-    <img src="https://img.shields.io/badge/WEBSITE-00FF00?style=flat-square&logo=googlechrome&logoColor=000000" alt="Website" />
-  </a>
-  <a href="https://www.facebook.com/raseldev.me">
-    <img src="https://img.shields.io/badge/FACEBOOK-111111?style=flat-square&logo=facebook&logoColor=00FF00" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/raseldev.me">
-    <img src="https://img.shields.io/badge/INSTAGRAM-111111?style=flat-square&logo=instagram&logoColor=00FF00" alt="Instagram" />
-  </a>
-  <a href="https://x.com/RaselDev_ME">
-    <img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=00FF00" alt="X" />
-  </a>
-  <a href="https://www.youtube.com/@Raseldev-me">
-    <img src="https://img.shields.io/badge/YOUTUBE-111111?style=flat-square&logo=youtube&logoColor=00FF00" alt="YouTube" />
-  </a>
-  <a href="mailto:hello@raseldev.tech">
-    <img src="https://img.shields.io/badge/EMAIL-111111?style=flat-square&logo=gmail&logoColor=00FF00" alt="Email" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <code>BUILD · EXPLORE · IMPROVE · REPEAT</code>
-</p>
-
-<p align="center">
-  <sub>Designed & maintained by Rasel Ahammed</sub>
-</p>
+*Building, learning and improving one project at a time.*
